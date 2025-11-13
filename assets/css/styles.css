@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* <!------------------------------------------------navbar section------------------------------------------------------------------> */
+.navbar{
+    background-color:black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+    width: 100%;
+    
+}
+.logo{
+    color: white;
+    padding: 20px 30px;
+    font-size: 25px;
+    font-family: georgia;
+}
+ ul{
+    list-style: none;
+    color: white;
+  
+}
+.list .listitem{
+    position: relative;
+    color: white;
+}
+.list .listitem a{
+    color: white;
+    text-decoration: none;
+}
+.listcontainer{
+    display: flex;
+}
+.listcontainer .list{
+    display: flex;
+    padding: 5px;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.listitem{
+    padding: 20px 10px;
+    margin-left: 8px;
+}
+.fa-bars{
+    position: absolute;
+    color: white;
+    right: 0;
+    top: 30px;
+    visibility: hidden;
+}
+
+
+/* <!-----------------------------------home section--------------------------------> */
+.homesection
+{
+    background:url('../images/wallpaper.jpg');
+    /* padding: 200px 0; */
+   width:  100%;
+   padding: 100px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    backdrop-filter: blur(10px);
+   
+}
+.homesection  .content{
+    text-align: center;   
+}
+.content{
+  padding-top: 50px;
+}
+.content p{
+    color:white;
+    font-weight: bolder;
+    font-size: 25px;
+   text-align: center;
+}
+.content h1{
+    color: white;
+    font-weight: bolder;
+    font-size: 40px;
+  
+}
+.btn{
+    padding: 10px 20px;
+    margin:10px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+
+/* <!------------------------about section--------------------------------------------> */
+     .aboutsection{
+        /* height: 100%; */
+        width: 100%;
+        background-color: black;
+        display: flex;
+        flex-wrap: wrap;
+        /* flex-direction: row; */
+     }
+    .section1
+     {
+        width:30% ;
+        margin: auto;
+     
+     }
+     .section1 h2{
+        text-align: center;
+        color: white;
+        margin-bottom: 10px;
+     }
+     .section1 p{
+        text-align: center;
+        color: white;
+        margin-bottom: 20px;
+     }
+     .section1 label{
+        color: grey;
+        text-align: center;
+     }
+     .section1 input{
+        background-color: orangered;
+        color: white;
+        text-align: center;
+        padding: 10px 30px;
+         margin-left: 35px;
+         margin-top: 15px;
+        
+     }
+     .section2{
+        width: 30%;
+        margin: auto;
+        padding: 50px;
+        display: block;
+        
+     }
+     .section2 h2{
+        color:white;
+        margin-bottom: 10px;
+        padding: auto;
+
+        
+     }
+     .section2 ul li{
+        color: white;
+        padding: 10px;
+        font-size: 18px;
+        width: 100%;
+     }
+     .section2 span{
+        color: grey;
+        font-size: 16px;
+        text-align: justify;
+     }
+/* <!------------------------------------requirements section-----------------------------------------> */
+.requirementsdiv{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: lightgray;
+    padding: 50px;
+    /* height: 500px; */
+}
+.requireinfo{
+    width: 45%;
+    margin-left: 6%;
+    padding-bottom: 20px;
+    /* display: flex; */
+}
+.requireinfo h2{
+    margin-bottom: 20px;
+    text-align: center;
+}
+.requireinfo p{
+    text-align: left;
+    padding-bottom: 10px;
+    width: 100%;
+}
+.imagediv{
+    width: 40%;
+    margin: auto;
+    padding: 10px;
+  display: flex;  
+}
+/* <!---------------------------------------Types of camping section-----------------------------------------------> */
+.campingdiv{
+    width: 100%;
+   margin: auto;
+}
+header{
+    text-align: center;
+    font-size: 30px;
+    margin: 30px;
+    margin-top: 20px;  
+}
+.camptype{
+    /* height: 400px; */
+    width: 25%;
+    float: left;
+    margin-left: 6%;
+    padding-bottom: 20px;
+}
+.camptype p,h4{
+ padding:10px;
+ width: 100%;
+}
+.icon{
+    border:2px solid green;
+  float: right;
+}
+/* <!-----------------------------------footer section--------------------------------> */
+.footer{
+    /* height: 100px; */
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: end;
+}
+.footer p{
+    color: white;
+    padding: 30px;
+}

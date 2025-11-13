@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>template1</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet"  type="text/css"  href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/mediaqueries.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+ <!-------------------------------------------------------Navigation Bar---------------------->  
+ <div class="navbar">
+    <div class="logo">Camping</div>
+   
+    <div class="listcontainer">
+      <ul class="list">
+         <li class="listitem"><a href="#">Home</a></li>
+         <li class="listitem"><a href="#aboutsection">About</a></li>
+         <li class="listitem"><a href="#">Requirements</a></li>
+         <li class="listitem"><a href="#">Categories</a></li>
+         <li class="listitem"><i class="fa-brands fa-facebook"></i></li>
+         <li class="listitem"><i class="fa-brands fa-twitter"></i></li>
+         <li class="listitem"><i class="fa-brands fa-instagram"></i></li>
+        
+      </ul>
+       <i class="fa-solid fa-bars" id="bar-icon" onclick="showList()"></i>
+    </div>
+    </div>
+
+<!-------------------------------------------------------------Home section---------------------------------->
+   
+   <section id="home" class="homesection">
+       <div class="content">
+          <p>Life Is Best When You're Camping</p>
+          <br>
+          <h1>Everything is better when you're camping</h1>
+          <br>
+          <input type="submit" class="btn" value="Get Started"><input type="submit" class="btn" value="Learn More" style="border: 2px solid orangered; color: orangered;">
+       </div>
+   </section>
+
+<!----------------------------------------------------------------About section------------------------------>  
+   <main class="aboutsection">
+
+      <div class="section1" id="aboutsection">
+        <h2>Know about Camping?</h2>
+        <p>Camping is an outdoor recreational activity that involves spending time in nature,
+          often in a tent or other temporary shelter.</p>
+        <label>
+         It can range from a simple overnight stay in a backyard to a multi-day adventure in the wilderness.
+          Camping can be done in various environments including forests, mountains, deserts, and near bodies of water.
+        </label>
+        <br>
+        <input type="button" value="Know more about camping">
+      </div>
+      
+      <div class="section2">
+       <h2>Best Seasons for Camping</h2>
+          <ul style="list-style-type: none;">
+            <li>Summer:-<span>Warmest weather, most daylight hours</span></li>
+            <li>Atumn:-<span>Best for foliage viewing and cooler temperatures.</span></li>
+            <li>Winter:-<span>Can be great for snow activities like skiing and snowshoeing.</span></li>
+          </ul>
+      </div>
+
+   </main>
+<!---------------------------------Requirements section--------------------------------------------------->
+   <div class="requirementsdiv">
+   <div class="requireinfo">
+    <h2 style="text-align: center;">Requirements For Camping</h2>
+    
+    <p>SHELTER: A tent or other emergency shelter to protect you from the elements </p>
+     <p>CLOTHING: Weather-appropriate clothing and rain gear </p>
+     <p>SLEEPING: A sleeping bag, pillow, and sleeping pad or air mattress</p> 
+     <p>WATER: At least two liters of water per person per day</p> 
+     <p>SAFETY: A first aid kit, emergency blanket, and water treatment or filtration system</p> 
+     <p>COOKING: A stove, fuel, pots and pans, cooking utensils, and a mess kit</p> 
+     <p>LIGHTING: A lantern, headlamps or flashlights, and extra batteries</p> 
+   </div>
+   <div class="imagediv">
+     <img src="assets/images/requirements.jpeg" height="300px" width="100%">
+   </div>
+   </div>
+<!-------------------------------- Types of Camping Section------------------------------------------------>
+<div class="campingdiv">
+   <header>Types Of Camping</header>
+
+  <div class="camptype">
+  <img src="assets/images/mobilecamping.webp" type="image/webp" height="200px" width="100%" class="img" >
+  <h4 style="text-align: center; font-size: 18px;"> Mobile-Camping </h4>
+  <p>Mobile camping can also refer to a type of safari where you travel in a private vehicle with a guide and camp assistant.</p>
+  <img class="icon" src="assets/images/campingicon.jpg" height="60px" width="60px" style="border-radius: 50%;">
+  </div>
+
+  <div class="camptype">
+   <img src="assets/images/wintercamping.jpg" type="image/webp" height="200px" width="100%" class="img" >
+   <h4 style="text-align: center; font-size: 18px;"> Winter-Camping </h4>
+   <p>
+      Winter camping is a unique and exhilarating outdoor experience that requires careful planning and preparation. 
+   </p>
+   <img  class="icon" src="assets/images/campingicon.jpg" height="60px" width="60px" style="border-radius: 50%;">
+  </div>
+
+  <div class="camptype">
+   <img  src="assets/images/tentcamping.jpeg" type="image/jpeg" height="200px" width="100%"  class="img">
+   <h4 style="text-align: center; font-size: 18px;">Desert-Camping</h4>
+   <p>
+      Desert camping can be a thrilling adventure, but it requires careful planning and preparation. When camping in the desert.
+   </p>
+   <img class="icon" src="assets/images/campingicon.jpg" height="60px" width="60px" style="border-radius: 50%; margin-bottom: 10px;">
+  </div>
+
+</div>
+
+<!------------------------------------------------Footer Section--------------------------------------------------------------->
+
+<div class="footer">
+<p>all copy rights-2024</p>
+</div>
+<script src="./assets/js/script.js"></script>
+</body>
+</html>
